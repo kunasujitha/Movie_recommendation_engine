@@ -12,7 +12,7 @@ from movie_recommendation_engine import (
 )
 
 # ==============================
-# Page Config (matches UI image)
+# Page Config 
 # ==============================
 st.set_page_config(
     page_title="Movie Recommendation System",
@@ -26,14 +26,14 @@ st.title("🎬 Movie Recommendation System")
 st.write("Personalized movie recommendations using Machine Learning")
 
 # ==============================
-# Sidebar (Blue Panel in Image)
+# Sidebar 
 # ==============================
 st.sidebar.header("Choose Recommendation Type")
 
 option = st.sidebar.radio(
     "",
     (
-        "Collaborative Filtering (User-based)",
+        "Collaborative Filtering (Item-based)",
         "Content-Based Filtering",
         "Trending Movies"
     )
@@ -42,8 +42,8 @@ option = st.sidebar.radio(
 # ==============================
 # Collaborative Filtering UI
 # ==============================
-if option == "Collaborative Filtering (User-based)":
-    st.subheader("👥 User-Based Collaborative Filtering")
+if option == "Collaborative Filtering (Item-based)":
+    st.subheader("Item-Based Collaborative Filtering")
 
     col1, col2 = st.columns([1, 2])
 
@@ -118,3 +118,4 @@ else:
             result,
             use_container_width=True
         )
+
